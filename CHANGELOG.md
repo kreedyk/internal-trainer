@@ -11,14 +11,30 @@
 - Fixed a rare crash during cutscenes
 - Fixed a crash on the main menu when Krauser Beret was disabled while still installed
 - Fixed a crash when loading a room with Character Swap enabled alongside some mods
+- Fixed Real-Time Inventory randomly refusing to switch weapons until the next room
+- Fixed a crash at the end of some cutscenes (such as the bridge cutscene) when using modded cutscene models
+- Fixed a texture memory leak that grew on every room change while Ashley was being unloaded and reloaded
+- Fixed models popping in and out while using Explore Cutscene
 
 ### Changes
 - Brand new interface menu design
 - Ptas Manipulation now affects all money drops, with an optional random checkbox
 - plxx.udas now covers animations for Walk While Aim feature, which fixes glitches that occur if the user modifies weapon animations — reported by shin
+- Auto Save is now completely silent, it saves without opening the typewriter screen or pausing the game
+- Redesigned the Auto Save window, with a save slot picker that shows the room and date of each slot
+- "Fast Loading" was renamed to "No screen fades" and moved to Cutscenes > Quick Start
+- Updated the female animations, including a new set for the Shotgun. Ada and Ashley can now use Leon's Shotgun correctly - Thanks WrathFul for the FCV's
 
 ### New Features
- -
+- Added compatibility with Steam Deck / Linux (Proton) — Thanks Satvara192 for helping testing it
+- Added modern .lfs decompressor — rooms and doors now load almost instantly
+- Added Quick Start — boot straight into a New Game, choosing difficulty, costume and starting room, or load your most recent save
+- Added a weapon draw animation to Real-Time Inventory
+- Added weapon poses in the inventory for Ada and Ashley, with support for user-customized animations
+
+### Removed
+- Removed the timer-based Auto Save
+- Removed the Companion Sleep Hook option — it is now applied automatically when needed
  
 ---
 
