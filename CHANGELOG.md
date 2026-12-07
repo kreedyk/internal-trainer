@@ -17,6 +17,7 @@
 - Fixed models popping in and out while using Explore Cutscene
 
 ### Changes
+- plxx.udas is no longer used, please read the new documentation if you have modified this [ex-plxx_udas.md](./ex-plxx_udas.md)
 - Brand new interface menu design
 - Ptas Manipulation now affects all money drops, with an optional random checkbox
 - plxx.udas now covers animations for Walk While Aim feature, which fixes glitches that occur if the user modifies weapon animations — reported by shin
