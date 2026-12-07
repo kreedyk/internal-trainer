@@ -56,6 +56,7 @@ The game reads some slots of the player data directly. For characters that do no
 | | 90, 91 | 43, 44 |
 | | 92, 93 | 45, 46 |
 | | 125 to 130 | 47 to 52 |
+| Ashley only | 41, 42, 43, 44 (her own file, patched in memory, not in the plxx) | 33, 34, 35, 36 |
 | Male, except Krauser (Leon, Hunk, Wesker...) | 31 | 53 |
 | | 125 to 130 | 54 to 59 |
 | Krauser | 31, 125 to 130 | his own entries 31, 125 to 130 |
@@ -85,6 +86,10 @@ So, to change the knife-aiming animations Ashley uses, edit entries 47 to 52, no
 | 010 | TPL | 64 | Knife textures (TPL) for entry 9 | `pl00[1]` (TPL) + image of pack `01000000` |
 | 031 | FCV | 7232 | Knife-drawing (krauser's animation) | `pl0a[31]` |
 | 032 | SEQ | 128 | SEQ of the knife ready animation (Krauser) | `pl0a[32]` (same data also in `pl21[115]`) |
+| 033 | FCV | 13728 | Falling down from a ledge, first motion (ada's animation), used by Ashley (her own entry 41) | `pl16[41]` |
+| 034 | SEQ | 192 | SEQ of entry 33, sound cues and effects | `pl16[42]` (same data also in `pl0b[42]`) |
+| 035 | FCV | 7456 | Falling down from a ledge, landing motion (Ashley's own animation), used by Ashley (her own entry 43). The camera joints are replaced by Ada's, re-timed to Ashley's 45 frames, without that the camera stays tilted | **file shipped with the trainer** (`035.FCV.lfs`, made from `pl01[43]`) |
+| 036 | SEQ | 192 | SEQ of entry 35, Ashley's own landing sequence, used for her own entry 44. Its sound cue 22 is changed to 21, which is the landing sound in the sound bank that follows Ada's layout | `pl01[44]` |
 | 040 | BIN | 142336 | Knife model (BIN) for Ashley | **file shipped with the trainer** (`040.BIN.lfs`) |
 | 041 | TPL | 128 | Knife textures (TPL) for entry 40, two images loaded from `knife_ash_diff.dds` and `knife_ash_bump.dds` | **file shipped with the trainer** (`041.TPL.lfs`) |
 | 042 | FCV | 6496 | Knife-drawing (ada's animation) | `pl16[31]` |
