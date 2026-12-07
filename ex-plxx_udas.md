@@ -1,4 +1,4 @@
-# Player Overrides - how to replace or add player data
+# Player Overrides - old plxx.udas guide
 
 Resident Evil 4 keeps each character's models, textures and animations in their own file (`BIO4\Em\pl00.udas.lfs` is Leon, `pl01` Ashley, `pl0b` Ada, and so on). When the trainer lets a character use something that character does not own (Ashley throwing a grenade, Hunk holding a knife...), the data comes from a shared block of **entries** that the trainer prepares in memory every time the game loads a character.
 
