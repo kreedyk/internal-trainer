@@ -26,6 +26,8 @@
 - Updated the female animations, including a new set for the Shotgun. Ada and Ashley can now use Leon's Shotgun correctly - Thanks WrathFul for the FCV's
 
 ### New Features
+- Added Skip Radio Call feature
+- Added Radio Calls with facial expressions for all characters — They need to have facial weights! by default, only Ashley and Krauser have them (Ada only blinks)
 - Added compatibility with Steam Deck / Linux (Proton) — Thanks Satvara192 for helping testing it
 - Added modern .lfs decompressor — rooms and doors now load almost instantly
 - Added Quick Start — boot straight into a New Game, choosing difficulty, costume and starting room, or load your most recent save
