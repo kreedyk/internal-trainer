@@ -3,7 +3,6 @@
 ## v1.0.0
 
 ### Bug Fixes
-
 - Fixed crashes with some versions of qingsheng dll
 - Fixed issue where female characters were unable to use TMP w/ stock
 - Fixed crashes when enemies or breakable objects dropped money while Ptas Manipulation was enabled
@@ -27,8 +26,10 @@
 - Updated the female animations, including a new set for the Shotgun. Ada and Ashley can now use Leon's Shotgun correctly - Thanks WrathFul for the FCV's
 
 ### New Features
+- Added Ashley physics inside cutscenes
+- Added facial expressions for all characters inside cutscenes when using Character Swap — They need to have facial weights! by default, only Ashley and Krauser have them (Ada only blinks)
 - Added Skip Radio Call feature
-- Added Radio Calls with facial expressions for all characters — They need to have facial weights! by default, only Ashley and Krauser have them (Ada only blinks)
+- Added Radio Calls with facial expressions for all characters — They also need facial weights
 - Added compatibility with Steam Deck / Linux (Proton) — Thanks Satvara192 for helping testing it
 - Added modern .lfs decompressor — rooms and doors now load almost instantly
 - Added Quick Start — boot straight into a New Game, choosing difficulty, costume and starting room, or load your most recent save
