@@ -8,3 +8,4 @@ Trainer for Resident Evil 4 Classic (2005).
 # Others
 
 **Character Swap - Player Overrides** [ex-plxx_udas.md](./ex-plxx_udas.md)
+**PBR - Custom shaders for models** [pbr.md](./pbr.md)
