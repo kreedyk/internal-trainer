@@ -60,8 +60,15 @@ The game reads some slots of the player data directly. For characters that do no
 | Male, except Krauser (Leon, Hunk, Wesker...) | 31 | 53 |
 | | 125 to 130 | 54 to 59 |
 | Krauser | 31, 125 to 130 | his own entries 31, 125 to 130 |
+| Ashley only | 20 (her own file, empty in the game), the right hand while a grenade is equipped | 137 |
 
 So, to change the knife-aiming animations Ashley uses, edit entries 47 to 52, not 125 to 130.
+
+### Grenade hands
+
+**Ashley** has no open hand to hold a grenade, so the trainer gives her entry 137 (`137.BIN`) when a hand, flash or incendiary grenade is equipped. It needs no TPL: it uses the texture table of the costume she is wearing, and the trainer points its material at the same image her normal right hand uses (the number changes from costume to costume, so whatever number is inside `137.BIN` is overwritten). Only the first material of the hand is changed. Without `137.BIN` she keeps her normal hand.
+
+**Ada** does not use an entry of this list, and a `Player Overrides` file does not change her grenade hand. Normally it is the hand that comes inside the grenade's own weapon file, as in the original game. Only with Ada Cinematic on does the trainer switch to the hand of her player file (slot 020).
 
 ## 3. Character files named in the list
 
@@ -146,6 +153,7 @@ So, to change the knife-aiming animations Ashley uses, edit entries 47 to 52, no
 | 129 | FCV | 11552 | Knife aiming down (krauser's knife animation) | `pl0a[129]` |
 | 130 | FCV | 9568 | Knife slash aiming down (krauser's animation) | `pl0a[130]` |
 | 134 | TPL | 64 | Texture stub (TPL) of BIN 133 | generated at startup (image taken from the game's image packs) |
+| 137 | BIN | 15648 | Ashley's open right hand for holding a grenade (see section 2) | **file shipped with the trainer** (`137.BIN`) |
 | 147 | FCV | 10944 |  | `em39[213]`, bytes patched |
 | 148 | FCV | 15680 |  | `em3f[26]`, bytes patched |
 | 149 | FCV | 10944 |  | `em39[213]`, bytes patched |
@@ -173,7 +181,7 @@ So, to change the knife-aiming animations Ashley uses, edit entries 47 to 52, no
 | 171 | FCV | 13792 | Leon low melee | `pl00[33]` (same data also in `pl10[33]`, `pl19[33]`) |
 | 172 | - | 64 | Filler (64 bytes) | built in |
 
-Entries 136 to 146 (the old grappling-hook set) are gone: the hookshot cable now comes straight from Ada's own file.
+Entries 136 and 138 to 146 (the old grappling-hook set) are gone: the hookshot cable now comes straight from Ada's own file.
 
 ## Special Thanks
 - WrathFul for providing the old plxx FCV list.
