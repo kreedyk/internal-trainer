@@ -26,6 +26,8 @@
 - Updated the female animations, including a new set for the Shotgun. Ada and Ashley can now use Leon's Shotgun correctly - Thanks WrathFul for the FCV's
 
 ### New Features
+- Added full PBR support for all characters – you need to create your own materials. see: [pbr.md](./pbr.md)
+- Added Strobe Laser feature
 - Added Ashley physics inside cutscenes
 - Added facial expressions for all characters inside cutscenes when using Character Swap — They need to have facial weights! by default, only Ashley and Krauser have them (Ada only blinks)
 - Added Skip Radio Call feature
