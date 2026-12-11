@@ -16,6 +16,7 @@
 - Fixed models popping in and out while using Explore Cutscene
 
 ### Changes
+- Escape Points has been renamed to Custom Teleports, it has also been improved. Now possible to choose the prompt from a large list of options
 - plxx.udas is no longer used, please read the new documentation if you have modified this [ex-plxx_udas.md](./ex-plxx_udas.md)
 - Brand new interface menu design
 - Ptas Manipulation now affects all money drops, with an optional random checkbox
