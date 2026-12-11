@@ -154,6 +154,7 @@ So, to change the knife-aiming animations Ashley uses, edit entries 47 to 52, no
 | 130 | FCV | 9568 | Knife slash aiming down (krauser's animation) | `pl0a[130]` |
 | 134 | TPL | 64 | Texture stub (TPL) of BIN 133 | generated at startup (image taken from the game's image packs) |
 | 137 | BIN | 15648 | Ashley's open right hand for holding a grenade (see section 2) | **file shipped with the trainer** (`137.BIN`) |
+| 139 | FCV | 13696 | Reverse Kick (the Novistador's kick) | `em2d[92]` |
 | 147 | FCV | 10944 |  | `em39[213]`, bytes patched |
 | 148 | FCV | 15680 |  | `em3f[26]`, bytes patched |
 | 149 | FCV | 10944 |  | `em39[213]`, bytes patched |
@@ -181,7 +182,7 @@ So, to change the knife-aiming animations Ashley uses, edit entries 47 to 52, no
 | 171 | FCV | 13792 | Leon low melee | `pl00[33]` (same data also in `pl10[33]`, `pl19[33]`) |
 | 172 | - | 64 | Filler (64 bytes) | built in |
 
-Entries 136 and 138 to 146 (the old grappling-hook set) are gone: the hookshot cable now comes straight from Ada's own file.
+Entries 136, 138 and 140 to 146 (the old grappling-hook set) are gone: the hookshot cable now comes straight from Ada's own file.
 
 ## Special Thanks
 - WrathFul for providing the old plxx FCV list.
