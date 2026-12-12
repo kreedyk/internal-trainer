@@ -3,6 +3,7 @@
 ## v1.0.0
 
 ### Bug Fixes
+- Fixed Krauser quiver disappearing 
 - Fixed crashes with some versions of qingsheng dll
 - Fixed issue where female characters were unable to use TMP w/ stock
 - Fixed crashes when enemies or breakable objects dropped money while Ptas Manipulation was enabled
