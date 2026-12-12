@@ -40,6 +40,8 @@
 - Added weapon poses in the inventory for Ada and Ashley, with support for user-customized animations
 
 ### Removed
+- Removed Initialize Structure button, no longer used
+- Removed Bow Animation feature — Now activated by default when with Leon
 - Removed the timer-based Auto Save
 - Removed the Companion Sleep Hook option — it is now applied automatically when needed
  
