@@ -24,7 +24,7 @@
 - plxx.udas now covers animations for Walk While Aim feature, which fixes glitches that occur if the user modifies weapon animations — reported by shin
 - Auto Save is now completely silent, it saves without opening the typewriter screen or pausing the game
 - Redesigned the Auto Save window, with a save slot picker that shows the room and date of each slot
-- "Fast Loading" was renamed to "No screen fades" and moved to Cutscenes > Quick Start
+- "Fast Loading" was renamed to "No screen fades"
 - Updated the female animations, including a new set for the Shotgun. Ada and Ashley can now use Leon's Shotgun correctly - Thanks WrathFul for the FCV's
 
 ### New Features
