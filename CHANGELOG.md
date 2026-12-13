@@ -17,6 +17,7 @@
 - Fixed models popping in and out while using Explore Cutscene
 
 ### Changes
+- Ada Cinematic has been renamed to Ada Reimagined and moved to the new "Extra Characters" tab — it's an entirely new Ada that takes full advantage of the trainer's new physics system
 - Escape Points has been renamed to Custom Teleports, it has also been improved. Now possible to choose the prompt from a large list of options
 - plxx.udas is no longer used, please read the new documentation if you have modified this [ex-plxx_udas.md](./ex-plxx_udas.md)
 - Brand new interface menu design
@@ -28,6 +29,9 @@
 - Updated the female animations, including a new set for the Shotgun. Ada and Ashley can now use Leon's Shotgun correctly - Thanks WrathFul for the FCV's
 
 ### New Features
+- Added Call Merchant and Save desk feature — Enabled by default: now, when you press the hotkeys (default: Home/Delete), instead of simply opening the screens, it summons the merchant and the typewriter
+- Added the Krauser Bow in a secret new easter egg area — it can be sold or upgraded at the Merchant
+- Added Taser weapon — The first completely new weapon in the game, featuring tuning-ups and entirely unique behavior. Becomes available for purchase starting with the second merchant
 - Added full PBR support for all characters – you need to create your own materials. see: [pbr.md](./pbr.md)
 - Added Strobe Laser feature
 - Added Ashley physics inside cutscenes
@@ -41,6 +45,7 @@
 - Added weapon poses in the inventory for Ada and Ashley, with support for user-customized animations
 
 ### Removed
+- Removed Super Punisher feature
 - Removed Initialize Structure button, no longer used
 - Removed Bow Animation feature — Now activated by default when with Leon
 - Removed the timer-based Auto Save
