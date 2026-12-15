@@ -29,6 +29,7 @@
 - Updated the female animations, including a new set for the Shotgun. Ada and Ashley can now use Leon's Shotgun correctly - Thanks WrathFul for the FCV's
 
 ### New Features
+- Added an entirely new Effects tab, where you can manage all in-game effects individually
 - Added Call Merchant and Save desk feature — Enabled by default: now, when you press the hotkeys (default: Home/Delete), instead of simply opening the screens, it summons the merchant and the typewriter
 - Added the Krauser Bow in a secret new easter egg area — it can be sold or upgraded at the Merchant
 - Added Taser weapon — The first completely new weapon in the game, featuring tuning-ups and entirely unique behavior. Becomes available for purchase starting with the second merchant
@@ -45,6 +46,7 @@
 - Added weapon poses in the inventory for Ada and Ashley, with support for user-customized animations
 
 ### Removed
+- Removed features Remove Chainsaw Smoke Effects and Death Corpse Effects – the new Effects tab replaces this entirely
 - Removed Super Punisher feature
 - Removed Initialize Structure button, no longer used
 - Removed Bow Animation feature — Now activated by default when with Leon
