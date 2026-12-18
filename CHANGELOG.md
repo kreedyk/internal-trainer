@@ -3,6 +3,8 @@
 ## v1.0.0
 
 ### Bug Fixes
+- Fixed Kill Aura killing Ashley on R206
+- Fixed incorrect prompt when playing as Krauser in R223 and R502
 - Fixed Krauser quiver disappearing 
 - Fixed crashes with some versions of qingsheng dll
 - Fixed issue where female characters were unable to use TMP w/ stock
@@ -17,6 +19,7 @@
 - Fixed models popping in and out while using Explore Cutscene
 
 ### Changes
+- Krauser Arm feature no longer requires using a mixed herb to unlock the arm for other characters. Also, if you don't want the arm to be available all the time, you can now purchase limited uses from the Merchant. Buying a bottle of pills that lets you use the arm as long as you have it in your inventory
 - Ada Cinematic has been renamed to Ada Reimagined and moved to the new "Extra Characters" tab — it's an entirely new Ada that takes full advantage of the trainer's new physics system
 - Escape Points has been renamed to Custom Teleports, it has also been improved. Now possible to choose the prompt from a large list of options
 - plxx.udas is no longer used, please read the new documentation if you have modified this [ex-plxx_udas.md](./ex-plxx_udas.md)
@@ -46,6 +49,7 @@
 - Added weapon poses in the inventory for Ada and Ashley, with support for user-customized animations
 
 ### Removed
+- Removed feature Krauser Arm mixed herb method
 - Removed features Remove Chainsaw Smoke Effects and Death Corpse Effects – the new Effects tab replaces this entirely
 - Removed Super Punisher feature
 - Removed Initialize Structure button, no longer used
