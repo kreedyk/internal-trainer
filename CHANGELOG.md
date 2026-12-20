@@ -19,6 +19,7 @@
 - Fixed models popping in and out while using Explore Cutscene
 
 ### Changes
+- Discord RPC and character swap updated with new character renders
 - Krauser Beret feature/mod no longer exists. It is now part of the character swap, appearing as an outfit for Krauser
 - Krauser Arm feature no longer requires using a mixed herb to unlock the arm for other characters. Also, if you don't want the arm to be available all the time, you can now purchase limited uses from the Merchant. Buying a bottle of pills that lets you use the arm as long as you have it in your inventory
 - Ada Cinematic has been renamed to Ada Reimagined and moved to the new "Extra Characters" tab — it's an entirely new Ada that takes full advantage of the trainer's new physics system
@@ -33,6 +34,7 @@
 - Updated the female animations, including a new set for the Shotgun. Ada and Ashley can now use Leon's Shotgun correctly - Thanks WrathFul for the FCV's
 
 ### New Features
+- Added 10 new characters to the character swap, bringing the total to 24 playable characters/outfits. Including unused characters, such as Jill and Ashley winter coat
 - Added New Game Character Selection enabled by default — After selecting the difficulty, an entirely new screen appears
 - Added an entirely new Effects tab, where you can manage all in-game effects individually
 - Added Call Merchant and Save desk feature — Enabled by default: now, when you press the hotkeys (default: Home/Delete), instead of simply opening the screens, it summons the merchant and the typewriter
